@@ -248,10 +248,7 @@
         },
         "security": [
           {
-            "bearerAuth": []
-          },
-          {
-            "oauth2": []
+            "oauth21": []
           }
         ]
       },
@@ -2475,6 +2472,17 @@
         "scheme": "bearer",
         "bearerFormat": "JWT",
         "description": "Bearer token authentication using JWT (JSON Web Token). Include the token in the Authorization header as: `Authorization: Bearer <token>`"
+      },
+      "oauth21": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "https://hossainnoor23.us.auth0.com/authorize",
+            "tokenUrl": "https://hossainnoor23.us.auth0.com/auth/token",
+            "refreshUrl": "",
+            "scopes": {}
+          }
+        }
       }
     }
   },
